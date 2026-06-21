@@ -193,5 +193,4 @@ GitHub: https://github.com/Pratik-dev07
 LinkedIn : www.linkedin.com/in/pratik-singare-a0065a204
 
 
-GitHub: https://github.com/Pratik-dev07
-LinkedIn: Add your LinkedIn URL here
+
